@@ -915,3 +915,25 @@ tr:hover .mini-edit { opacity: 1; }
 .sp-form .btn, .th-form .btn { margin: 0 !important; padding: 5px 12px; }
 .sp-table .sp-line { white-space: normal; max-width: 460px; }
 .sp-table select.owner-pick { min-width: 104px; }
+
+/* jump-to links: solid colours, readable in light and dark mode */
+.ov-links a { color: #fff !important; border: 0; box-shadow: 0 3px 10px rgba(30, 27, 75, .15); transition: transform .15s, filter .15s; }
+.ov-links a:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.ov-links a:nth-child(1) { background: linear-gradient(100deg, #f97316, #db2777); }
+.ov-links a:nth-child(2) { background: linear-gradient(100deg, #d946ef, #9333ea); }
+.ov-links a:nth-child(3) { background: linear-gradient(100deg, #6366f1, #4f46e5); }
+.ov-links a:nth-child(4) { background: linear-gradient(100deg, #0ea5e9, #0284c7); }
+.ov-links a:nth-child(5) { background: linear-gradient(100deg, #16a34a, #0d9488); }
+.ov-links a:nth-child(6) { background: linear-gradient(100deg, #eab308, #ea580c); }
+.ov-links a:nth-child(7) { background: linear-gradient(100deg, #64748b, #334155); }
+
+@media (prefers-color-scheme: dark) {
+  .ov-me { background: linear-gradient(100deg, #1e1b4b, #3b0764) !important; color: #e0e7ff; }
+  .ov-hero .ov-more { background: #312e81 !important; color: #c7d2fe !important; }
+  .add-event, .guide-sync { background: linear-gradient(180deg, #052e16, var(--card) 140px) !important; }
+  .add-event h3, .guide-sync h3 { color: #86efac; }
+  .sp-form, .th-form { background: #052e16; border-color: #166534; }
+  .mini-add { background: #2e1065; color: #ddd6fe; border-color: #7c3aed; }
+  .conf-tgl { background: #26303b; }
+  .conf-tgl.on { background: #14532d; color: #bbf7d0; }
+}
