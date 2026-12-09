@@ -1045,3 +1045,9 @@ table.rc .nm.away { background: transparent !important; color: var(--muted) !imp
 #view-guidelines .goal ul.plain li { color: var(--ink); }
 #view-guidelines .goal ul.plain li::marker { color: var(--g); }
 @media (prefers-color-scheme: dark) { .tl-foot .pill.warn, .tl-foot a.pill, .tl-body a.pill { color: #fbbf24 !important; } .tl-foot .pill.ok { color: #86efac !important; } }
+.sp-rm { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 1rem; line-height: 1; padding: 0 3px; opacity: .45; }
+.sp-line:hover .sp-rm { opacity: 1; }
+.sp-rm:hover { color: #dc2626; }
+.ev-del { border: 0; background: none; cursor: pointer; font-size: .8rem; padding: 0 2px; margin-left: 4px; opacity: 0; filter: grayscale(1); transition: opacity .15s; }
+tr:hover .ev-del { opacity: .6; } .ev-del:hover { opacity: 1 !important; filter: none; }
+@media (hover: none) { .ev-del { opacity: .5; } }
